@@ -1,6 +1,6 @@
 {
     "name": "itu.interactor.runtime",
-    "rootNamespace": "",
+    "rootNamespace": "InteractionSystem",
     "references": [
         "GUID:75469ad4d38634e559750d17036d5f7c"
     ],
@@ -19,9 +19,10 @@
         "PS5",
         "QNX",
         "tvOS",
-        "WSA",
         "VisionOS",
         "WebGL",
+        "WindowsStandalone32Server",
+        "WindowsStandalone64Server",
         "GameCoreXboxOne",
         "XboxOne",
         "GameCoreScarlett"
